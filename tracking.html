@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Findy - Item Tracker</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <header class="tracking-header">
+    <h1>Findy Tracker</h1>
+    <p>Monitor your items in real time</p>
+  </header>
+
+  <main>
+    <section class="add-item">
+      <input type="text" id="newItemName" placeholder="Enter item name">
+      <select id="newItemIcon">
+        <option value="🔑">Key</option>
+        <option value="🎒">Bag</option>
+        <option value="💼">Wallet</option>
+        <option value="📱">Phone</option>
+      </select>
+      <button onclick="addItem()">Add Item</button>
+    </section>
+
+    <section class="map-container">
+      <div id="map"></div>
+    </section>
+
+    <section class="items-list">
+      <h2>Your Items</h2>
+      <div id="itemsContainer"></div>
+    </section>
+
+    <audio id="findySound">
+      <source src="findy-sound.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
